@@ -19,5 +19,10 @@ const logEvents = async (message, logName) => {
         console.log(err);
     }
 }
+const logger =(req, res, next) => {
+    logEvents(`${req.method}\t ${req.headers.origin} \t ${req.url}`, 'reqLog.txt');
+    console.log(`${req.method}\t${req.path}`);
+    next();
+}
 
-module.exports = logEvents;
+module.exports = {logger,logEvents};
