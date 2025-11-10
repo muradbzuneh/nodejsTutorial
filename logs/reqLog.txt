@@ -49,3 +49,13 @@
 20251108	00:26:02	042b77a7-2c00-40c6-abbf-03b05ee7f393	PUT	 undefined 	 /api/employee
 20251108	00:26:36	637ca676-8992-4845-888d-3cb7f3dafa15	PUT	 undefined 	 /api/employee
 20251108	00:27:51	050ce720-6a54-4753-9a41-e5d576b1d8e5	PUT	 undefined 	 /api/employee
+20251109	11:32:44	0519793d-6ba3-4fdc-b31a-a4c12e701aa4	GET	 undefined 	 /
+20251109	11:32:44	21d4aae1-e9df-4e17-9a33-2c5d3871dcd6	GET	 undefined 	 /css/style.css
+20251109	11:32:44	d9a0143b-1217-4d54-9478-afc36a544666	GET	 undefined 	 /favicon.ico
+20251109	11:33:41	fa84bb29-fc1c-41e6-9f49-7b20257d980e	GET	 undefined 	 /api/employee
+20251109	11:35:13	25beb7aa-aeaa-4eb3-9461-bfad50ba67dc	GET	 undefined 	 /api/employee
+20251110	11:36:08	4fd6daa2-1869-4ad3-8889-03aa30903b0a	POST	 undefined 	 /api/register
+20251110	11:37:36	780733f7-be26-4dd7-9463-3e2a2b8ef5ca	POST	 undefined 	 /api/register
+20251110	11:38:20	cd2e6a90-a379-42c4-9256-54b84a99d71b	POST	 undefined 	 /api/register
+20251110	11:39:53	08cc0bac-82cb-45eb-8472-467f34ea7567	POST	 undefined 	 /api/employee
+20251110	11:40:08	7c4276a0-3c49-4ab8-96e2-8cd752ccc92b	DELETE	 undefined 	 /api/employee
