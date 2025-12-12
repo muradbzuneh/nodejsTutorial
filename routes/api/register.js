@@ -2,8 +2,6 @@ const express = require('express');
 const router = express.Router();
 const newuser = require('../../controllers/registerContoller');
 
-router.post('/', newuser.handleNewUser, (req, res) =>{
- res.json(newuser);
-})
+router.post('/', newuser.handleNewUser)
 
 module.exports.router = router;
